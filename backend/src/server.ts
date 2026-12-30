@@ -23,6 +23,9 @@ import {
 } from "./middlewares/error.middleware.js";
 
 const app = express();
+
+app.set("trust proxy", 1);
+
 const PORT = Number(process.env.PORT) || 5000;
 
 // Security middleware
