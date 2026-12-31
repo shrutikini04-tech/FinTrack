@@ -26,7 +26,7 @@ ENV NODE_ENV=production
 COPY package*.json ./
 RUN npm ci --omit=dev
 
-# Copy application source, including generated Prisma Client
+# Copy source code including generated Prisma Client
 COPY --from=builder /app/src ./src
 
 EXPOSE 5000
